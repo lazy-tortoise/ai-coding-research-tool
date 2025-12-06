@@ -1,80 +1,36 @@
 {
-  "name": "ai-coding-research-tool",
-  "displayName": "AI Coding Research Tool",
-  "description": "一个专门调研AI编程技巧的智能工具，基于Claude Code插件系统构建",
-  "version": "1.0.0",
-  "author": "lazy-tortoise",
-  "license": "MIT",
-  "homepage": "https://github.com/lazy-tortoise/ai-coding-research-tool",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/lazy-tortoise/ai-coding-research-tool.git"
+  "name": "ai-research-marketplace",
+  "owner": {
+    "name": "lazy-tortoise",
+    "email": "lazy-tortoise@example.com"
   },
-  "main": "plugin/CLAUDE.md",
-  "keywords": [
-    "ai",
-    "coding",
-    "research",
-    "claude-code",
-    "plugin",
-    "programming",
-    "automation",
-    "best-practices"
-  ],
-  "category": "Development Tools",
-  "tags": [
-    "ai-research",
-    "coding-assistant",
-    "automation",
-    "productivity"
-  ],
-  "skills": [
-    "research-collector",
-    "research-analyzer",
-    "research-classifier",
-    "research-recommender"
-  ],
-  "dependencies": {
-    "claude-code": ">=1.0.0"
+  "metadata": {
+    "description": "AI编程研究工具市场 - 专门调研AI编程技巧的智能工具集合",
+    "version": "1.0.0"
   },
-  "engines": {
-    "node": ">=18.0.0",
-    "go": ">=1.21"
-  },
-  "files": [
-    "plugin/",
-    "skills/",
-    "CLAUDE.md"
-  ],
-  "install": {
-    "type": "marketplace",
-    "commands": [
-      "mkdir -p ~/.ai-research",
-      "cp -r plugin/* ~/.claude/plugins/ai-coding-research-tool/"
-    ]
-  },
-  "claude": {
-    "commands": [
-      "ai-research collect",
-      "ai-research analyze",
-      "ai-research classify",
-      "ai-research recommend",
-      "ai-research search",
-      "ai-research browse",
-      "ai-research trending",
-      "ai-research code-review",
-      "ai-research learning-path"
-    ],
-    "hooks": {
-      "onInstall": "setup-research-database",
-      "onUninstall": "cleanup-research-data"
+  "plugins": [
+    {
+      "name": "ai-coding-research-tool",
+      "description": "AI编程研究工具，包括数据收集、分析、分类和推荐功能",
+      "version": "1.0.0",
+      "author": {
+        "name": "lazy-tortoise"
+      },
+      "source": "./",
+      "category": "Development Tools",
+      "tags": [
+        "ai-research",
+        "coding-assistant",
+        "automation",
+        "productivity"
+      ],
+      "keywords": [
+        "ai",
+        "coding",
+        "research",
+        "claude-code",
+        "plugin"
+      ]
     }
-  },
-  "marketplace": {
-    "listed": true,
-    "verified": false,
-    "downloads": 0,
-    "rating": 0.0,
-    "reviews": 0
-  }
+  ]
 }

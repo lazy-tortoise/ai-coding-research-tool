@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add .claude-plugin/)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd Claude Code Marketplace configuration\n\n- Add .claude-plugin/marketplace.json for plugin distribution\n- Configure plugin metadata, dependencies, and Claude Code integration\n- Enable installation via /plugin marketplace add command\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push)",
+      "Bash(python -m json.tool .claude-plugin/marketplace.json)",
+      "WebSearch",
+      "mcp__web-reader__webReader",
+      "mcp__web-search-prime__webSearchPrime",
+      "Bash(python -m json.tool .claude-plugin/plugin.json)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

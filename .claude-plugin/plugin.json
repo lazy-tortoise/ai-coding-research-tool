@@ -1,0 +1,23 @@
+{
+  "name": "ai-coding-research-tool",
+  "version": "1.0.0",
+  "description": "一个专门调研AI编程技巧的智能工具，基于Claude Code插件系统构建",
+  "author": {
+    "name": "lazy-tortoise",
+    "email": "lazy-tortoise@example.com",
+    "url": "https://github.com/lazy-tortoise"
+  },
+  "homepage": "https://github.com/lazy-tortoise/ai-coding-research-tool",
+  "repository": "https://github.com/lazy-tortoise/ai-coding-research-tool",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "coding",
+    "research",
+    "claude-code",
+    "plugin",
+    "programming",
+    "automation",
+    "best-practices"
+  ]
+}
