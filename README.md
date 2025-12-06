@@ -68,7 +68,7 @@
 ### 安装步骤
 ```bash
 # 克隆项目
-git clone https://github.com/your-username/ai-coding-research-tool.git
+git clone https://github.com/lazy-tortoise/ai-coding-research-tool.git
 
 # 安装依赖
 cd ai-coding-research-tool
@@ -85,7 +85,7 @@ make build
 ### Claude Code插件集成
 ```bash
 # 安装插件
-/plugin marketplace add your-username/ai-coding-research-tool
+/plugin marketplace add lazy-tortoise/ai-coding-research-tool
 
 # 使用技巧调研功能
 /ai-research collect --source github --topic "React hooks"
